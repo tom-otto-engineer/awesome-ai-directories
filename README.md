@@ -23,6 +23,7 @@
 * [ToolPilot.ai](https://toolpilot.ai) – AI tool discovery platform with detailed reviews and comparison features.
 * [Submit AI Tools](https://submitaitools.org) – AI tools submission hub with category browsing and editorial review.
 * [Good AI Tools](https://goodaitools.com) – AI tool directory featuring high-quality discoveries and editorial picks.
+* [Tool Index](https://toolindex.net) – Curated directory of AI tools, SaaS and developer software. Free with a link back.
 * [Toolify](https://www.toolify.ai) – AI product directory for discovery and launch visibility. Free to submit.
 * [AI Directories](https://aidirectori.es) – Centralized hub of AI tool directories with submission tracking and progress dashboards.
 * [Future Tools](https://futuretools.io) – Curated AI tools and resources directory by Matt Wolfe.
