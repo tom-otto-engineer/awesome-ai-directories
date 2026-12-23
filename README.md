@@ -66,6 +66,7 @@
 * [Tool Find Dir](https://toolfinddir.com) – AI product directory for discovery and launch visibility. Freemium listing options.
 * [The Key Tools](https://thekeytools.com) – AI product directory for discovery and launch visibility. Freemium listing options.
 * [DoMore.ai](https://domore.ai) – AI product directory for discovery and launch visibility. Freemium listing options.
+* [Stepthrough](https://learn.ynteractive.com/content/ai-tools) – AI tools directory with hands-on lessons. Free to submit.
 
 ---
 
