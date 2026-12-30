@@ -66,6 +66,9 @@
 * [Tool Find Dir](https://toolfinddir.com) – AI product directory for discovery and launch visibility. Freemium listing options.
 * [The Key Tools](https://thekeytools.com) – AI product directory for discovery and launch visibility. Freemium listing options.
 * [DoMore.ai](https://domore.ai) – AI product directory for discovery and launch visibility. Freemium listing options.
+* [Agent Index](https://aiagentindex.com/) – Directory of AI agents, agent tools, MCP servers and AI agencies. Free to submit, paid options.
+* [itjustclicked](https://itjustclicked.com/) – Shortlists of software, AI tools and agencies grouped by the buyer they fit. Free to submit, paid options.
+* [Lister](https://www.lister.ai/) – Top 10 rankings of AI tools, SaaS and agencies. Paid places.
 
 ---
 
