@@ -66,6 +66,7 @@
 * [Tool Find Dir](https://toolfinddir.com) – AI product directory for discovery and launch visibility. Freemium listing options.
 * [The Key Tools](https://thekeytools.com) – AI product directory for discovery and launch visibility. Freemium listing options.
 * [DoMore.ai](https://domore.ai) – AI product directory for discovery and launch visibility. Freemium listing options.
+* [Altworthy](https://altworthy.com/is-there-an-ai-for) – Independent AI products grouped by task. Free to submit after email sign-in.
 
 ---
 
